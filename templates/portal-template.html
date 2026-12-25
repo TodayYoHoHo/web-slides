@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>课程演示文稿合集 · Portal</title>
+  <style>
+    :root {
+      --ink: #19382f;
+      --muted: #64746d;
+      --line: #dce3dc;
+      --accent: #153f38;
+      --paper: #fafbf7;
+      --gold: #d8ac62;
+      font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    .site { max-width: 1120px; margin: auto; padding: 0 36px 64px; }
+    .masthead {
+      min-height: 92px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand { display: flex; align-items: center; gap: 14px; font-weight: 700; font-size: 18px; }
+    .monogram {
+      width: 42px; height: 42px; display: grid; place-items: center;
+      border: 1px solid var(--ink); font-family: Georgia, serif; font-size: 20px;
+    }
+    .term { padding: 6px 12px; border: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    .hero { padding: 52px 0 44px; border-bottom: 1px solid var(--line); }
+    .eyebrow { font-size: 12px; letter-spacing: 0.14em; color: var(--muted); margin: 0 0 10px; }
+    .hero h1 { font-family: Georgia, "Songti SC", serif; font-size: 46px; margin: 0 0 14px; }
+    .hero p.intro { font-size: 19px; color: var(--muted); margin: 0; line-height: 1.6; }
+    .chapter-list { margin-top: 32px; display: grid; gap: 14px; }
+    .chapter {
+      display: grid;
+      grid-template-columns: 72px 1fr auto;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 24px;
+      border: 1px solid var(--line);
+      background: #ffffff;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .chapter:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .chapter-num { font-family: Georgia, serif; font-size: 26px; color: var(--gold); }
+    .chapter h3 { margin: 0 0 6px; font-size: 19px; }
+    .chapter p { margin: 0; font-size: 14px; color: var(--muted); }
+    .chapter-action a {
+      display: inline-block; padding: 9px 16px; border: 1px solid var(--ink);
+      font-size: 14px; font-weight: 600;
+    }
+    .chapter-action a:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="site">
+    <header class="masthead">
+      <div class="brand">
+        <span class="monogram">WS</span>
+        <span>Web Slides 演示合集</span>
+      </div>
+      <span class="term">2026 秋季</span>
+    </header>
+    <section class="hero">
+      <p class="eyebrow">COURSE / PRESENTATION PORTAL</p>
+      <h1>课程与项目演示目录</h1>
+      <p class="intro">点击下方任意专题即可在浏览器中开启 16:9 交互演示（支持步进动画、演讲者模式与画笔白板）。</p>
+    </section>
+    <div class="chapter-list">
+      <article class="chapter">
+        <span class="chapter-num">01</span>
+        <div>
+          <h3>专题一 · 演示标题</h3>
+          <p>一句话概述本讲的核心问题与内容。</p>
+        </div>
+        <div class="chapter-action"><a href="./slide-01.html">打开课件 ↗</a></div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>
